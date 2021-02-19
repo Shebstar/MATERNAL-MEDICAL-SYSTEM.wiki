@@ -1,4 +1,4 @@
-|TASK ID| TASK DESCRIPTION | TASK DEPENDENCIES | TASK HOURS|
+|TASK ID| TASK DESCRIPTION | TASK DEPENDENCIES | TASK DAYS|
 |-------|-------------------|------------------|-----------|
 |A | Project start | | 0|
 |B| Project schedule |A| 01|
